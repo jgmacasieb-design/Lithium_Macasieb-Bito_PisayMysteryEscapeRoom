@@ -1,9 +1,13 @@
+from cipher_puzzle import CipherPuzzle
+from logic_puzzle import LogicPuzzle
+from code_vault import CodeVault
+from escape_puzzle import EscapePuzzle
+
 cipher_terminal = CipherPuzzle()
 logic_console = LogicPuzzle()
 final_vault = CodeVault()
 
 escape_puzzles = [cipher_terminal, logic_console, final_vault]
-
 
 # Step 9 – Create the Polymorphic Puzzle Function
 def run_puzzle(puzzle):
@@ -34,6 +38,7 @@ def get_current_puzzle():
 
 # Step 11 – Display Puzzle Progress
 def view_progress():
+    print("")
     print("===== PUZZLE PROGRESS =====")
     found_first_unsolved = False
 
@@ -50,6 +55,7 @@ def view_progress():
             status = "LOCKED"
 
         print(f"{index}. {puzzle.puzzle_name} - {status}")
+        print("")
 # Step 12 – Display Incorrect Attempt Records
 def view_attempts():
     print("===== INCORRECT ATTEMPTS =====")

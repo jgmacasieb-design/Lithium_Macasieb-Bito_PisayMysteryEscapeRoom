@@ -1,5 +1,5 @@
 #STEP 14
-from PisayMysteryEscapeRoom.game_system import view_progress, solve_current_puzzle, view_attempts
+import game_system
 
 
 def main():
@@ -16,11 +16,11 @@ def main():
         choice = input("Enter your choice: ").strip()
 
         if choice == "1":
-            view_progress()
+            game_system.view_progress()
         elif choice == "2":
-            solve_current_puzzle()
+            game_system.solve_current_puzzle()
         elif choice == "3":
-            view_attempts()
+            game_system.view_attempts()
         elif choice == "4":
             print("Exiting Pisay Mystery Escape Room. Goodbye!")
             break

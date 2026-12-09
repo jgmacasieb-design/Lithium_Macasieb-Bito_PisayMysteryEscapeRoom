@@ -1,11 +1,12 @@
-class CipherPuzzle(EscapePuzzle):
+from escape_puzzle import EscapePuzzle
+class LogicPuzzle(EscapePuzzle):
     def __init__(self):
         super().__init__("Logic Console", "15")
     def display_puzzle(self):
-        print("===== LOGIC CONSOLE ===== \
-                A security code is multiplied by 3,\
-                then increased by 1\
-                The result is 57.\
+        print("===== LOGIC CONSOLE ===== \n \
+                A security code is multiplied by 3,\n\
+                then increased by 1\n\
+                The result is 57.\n\
               What is the original security code?")
     def check_answer(self, user_answer):
         if self.get_status() or self.is_locked_out() == True:
