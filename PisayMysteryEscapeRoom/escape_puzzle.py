@@ -27,4 +27,4 @@ class EscapePuzzle(ABC):
         pass
     @abstractmethod
     def check_answer(self, user_answer):
-        pass
+        pass#

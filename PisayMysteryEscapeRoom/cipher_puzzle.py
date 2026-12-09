@@ -18,4 +18,4 @@ class CipherPuzzle(EscapePuzzle):
                 self.record_attempt
                 return False
         else:
-            return False
+            return False#
