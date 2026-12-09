@@ -1,5 +1,5 @@
 #STEP 14
-from game_system import view_progress, solve_current_puzzle, view_attempts
+from PisayMysteryEscapeRoom.game_system import view_progress, solve_current_puzzle, view_attempts
 
 
 def main():
