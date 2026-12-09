@@ -13,4 +13,4 @@ def run_puzzle(puzzle):
         if puzzle.is_locked_out():
             print(f"SECURITY WARNING: {puzzle.puzzle_name} is now permanently SECURITY LOCKED!")
 
-    return is_valid
+    return is_valid 
