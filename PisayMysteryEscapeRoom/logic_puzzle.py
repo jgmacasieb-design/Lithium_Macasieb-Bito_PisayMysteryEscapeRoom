@@ -9,17 +9,17 @@ class LogicPuzzle(EscapePuzzle):
                 The result is 57.\n\
               What is the original security code?")
     def check_answer(self, user_answer):
-        if self.get_status() or self.is_locked_out() == True:
-            self.user_answer = (self.user_answer).strip()
-            try:
+        if self.get_status() or self.is_locked_out():
+            return False
+        user_answer = user_answer.strip()
+        try:
                 self.user_answer = int(self.user_answer)
-            except:
+        except:
                 print("Invalid Input: answer must be an integer")
-            if self.is_correct() == True:
-                self.mark_solved()
-                return True
-            else:
-                self.record_attempt
-                return False
+        user_answer = user_answer.strip().upper()
+        if self.is_correct(user_answer) == True:
+                        self.mark_solved()
+                        return True
         else:
-            return False#
+                        self.record_attempt()
+                        return False
